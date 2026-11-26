@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<config>
+  <constant name="sections">
+    <array>
+      <array>
+        <string>Фантастика</string>
+        <number>24</number>
+      </array>
+      <array>
+        <string>История</string>
+        <number>16</number>
+      </array>
+    </array>
+  </constant>
+  <constant name="shelves">
+    <number>2</number>
+  </constant>
+  <array>
+    <string>Городская библиотека</string>
+    <array>
+      <array>
+        <string>Фантастика</string>
+        <number>24</number>
+      </array>
+      <array>
+        <string>История</string>
+        <number>16</number>
+      </array>
+    </array>
+    <number>2</number>
+  </array>
+</config>
